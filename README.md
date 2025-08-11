@@ -19,9 +19,6 @@ go-grpc-rest-bench/
 ├─ api/
 │  ├─ proto/            # *.proto files
 │  └─ openapi/          # openapi.yaml (optional)
-├─ scripts/             # k6/vegeta/ghz scripts + result processors
-├─ testdata/            # payloads, fixtures
-├─ docker/              # Dockerfiles, compose
 ├─ Makefile
 ├─ go.mod
 └─ README.md
