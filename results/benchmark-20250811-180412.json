@@ -1,0 +1,111 @@
+{
+  "iterations": 500,
+  "results": [
+    {
+      "Method": "REST",
+      "Operation": "Ping",
+      "Iterations": 500,
+      "TotalTime": 24705209,
+      "MinLatency": 29667,
+      "MaxLatency": 316083,
+      "AvgLatency": 49360,
+      "P50Latency": 46541,
+      "P90Latency": 62666,
+      "P99Latency": 106500,
+      "Throughput": 20238.646837596072
+    },
+    {
+      "Method": "gRPC",
+      "Operation": "Ping",
+      "Iterations": 500,
+      "TotalTime": 24951959,
+      "MinLatency": 36042,
+      "MaxLatency": 286208,
+      "AvgLatency": 49853,
+      "P50Latency": 47291,
+      "P90Latency": 59292,
+      "P99Latency": 83083,
+      "Throughput": 20038.50679619985
+    },
+    {
+      "Method": "REST",
+      "Operation": "Echo",
+      "Iterations": 500,
+      "TotalTime": 23061125,
+      "MinLatency": 32208,
+      "MaxLatency": 178125,
+      "AvgLatency": 46073,
+      "P50Latency": 43208,
+      "P90Latency": 55583,
+      "P99Latency": 115292,
+      "Throughput": 21681.509466689073
+    },
+    {
+      "Method": "gRPC",
+      "Operation": "Echo",
+      "Iterations": 500,
+      "TotalTime": 24411666,
+      "MinLatency": 36500,
+      "MaxLatency": 167209,
+      "AvgLatency": 48768,
+      "P50Latency": 48292,
+      "P90Latency": 55875,
+      "P99Latency": 72000,
+      "Throughput": 20482.010527261846
+    },
+    {
+      "Method": "REST",
+      "Operation": "CreateItem",
+      "Iterations": 500,
+      "TotalTime": 23702791,
+      "MinLatency": 35083,
+      "MaxLatency": 151000,
+      "AvgLatency": 47349,
+      "P50Latency": 46042,
+      "P90Latency": 54833,
+      "P99Latency": 76917,
+      "Throughput": 21094.562239526982
+    },
+    {
+      "Method": "gRPC",
+      "Operation": "CreateItem",
+      "Iterations": 500,
+      "TotalTime": 24906958,
+      "MinLatency": 37000,
+      "MaxLatency": 211417,
+      "AvgLatency": 49763,
+      "P50Latency": 48541,
+      "P90Latency": 56292,
+      "P99Latency": 75459,
+      "Throughput": 20074.711652864233
+    },
+    {
+      "Method": "REST",
+      "Operation": "GetItem",
+      "Iterations": 500,
+      "TotalTime": 20536917,
+      "MinLatency": 29333,
+      "MaxLatency": 187708,
+      "AvgLatency": 41008,
+      "P50Latency": 39125,
+      "P90Latency": 47625,
+      "P99Latency": 107250,
+      "Throughput": 24346.400192394995
+    },
+    {
+      "Method": "gRPC",
+      "Operation": "GetItem",
+      "Iterations": 500,
+      "TotalTime": 24044500,
+      "MinLatency": 35917,
+      "MaxLatency": 302167,
+      "AvgLatency": 48022,
+      "P50Latency": 46875,
+      "P90Latency": 54792,
+      "P99Latency": 66042,
+      "Throughput": 20794.77635218033
+    }
+  ],
+  "timestamp": "2025-08-11T18:04:12+09:00",
+  "warmup": 50
+}

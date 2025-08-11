@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(code:*)",
+      "Bash(mkdir:*)",
+      "Bash(go mod init:*)",
+      "Bash(go get:*)",
+      "Bash(make:*)",
+      "Bash(curl:*)",
+      "Bash(go run:*)",
+      "Bash(pkill:*)",
+      "Bash(lsof:*)",
+      "Bash(kill:*)",
+      "Bash(git branch:*)",
+      "Bash(rm:*)",
+      "Bash(git push:*)"
+    ],
+    "deny": []
+  }
+}

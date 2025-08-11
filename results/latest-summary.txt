@@ -1,0 +1,115 @@
+BENCHMARK SUMMARY
+================
+
+=== GetItem ===
+REST Performance:
+  Throughput: 15518.21 req/s
+  Avg Latency: 64.366µs
+  P99 Latency: 259.708µs
+gRPC Performance:
+  Throughput: 7581.05 req/s
+  Avg Latency: 131.801µs
+  P99 Latency: 261.25µs
+
+GetItem Comparison:
+  gRPC is 0.49x faster in throughput
+  gRPC has 0.49x lower average latency
+
+=== BulkSmall ===
+REST Performance:
+  Throughput: 10244.94 req/s
+  Avg Latency: 97.556µs
+  P99 Latency: 419.791µs
+gRPC Performance:
+  Throughput: 10870.80 req/s
+  Avg Latency: 91.924µs
+  P99 Latency: 274.417µs
+
+BulkSmall Comparison:
+  gRPC is 1.06x faster in throughput
+  gRPC has 1.06x lower average latency
+
+=== BulkMedium ===
+REST Performance:
+  Throughput: 5281.78 req/s
+  Avg Latency: 189.27µs
+  P99 Latency: 483.5µs
+gRPC Performance:
+  Throughput: 9321.51 req/s
+  Avg Latency: 107.226µs
+  P99 Latency: 357.666µs
+
+BulkMedium Comparison:
+  gRPC is 1.76x faster in throughput
+  gRPC has 1.77x lower average latency
+
+=== BulkLarge ===
+REST Performance:
+  Throughput: 741.50 req/s
+  Avg Latency: 1.348554ms
+  P99 Latency: 1.591042ms
+gRPC Performance:
+  Throughput: 1702.31 req/s
+  Avg Latency: 587.384µs
+  P99 Latency: 874.416µs
+
+BulkLarge Comparison:
+  gRPC is 2.30x faster in throughput
+  gRPC has 2.30x lower average latency
+
+=== BulkXLarge ===
+REST Performance:
+  Throughput: 167.55 req/s
+  Avg Latency: 5.968167ms
+  P99 Latency: 7.090083ms
+gRPC Performance:
+  Throughput: 353.90 req/s
+  Avg Latency: 2.825592ms
+  P99 Latency: 3.349666ms
+
+BulkXLarge Comparison:
+  gRPC is 2.11x faster in throughput
+  gRPC has 2.11x lower average latency
+
+=== Echo ===
+REST Performance:
+  Throughput: 10850.84 req/s
+  Avg Latency: 92.095µs
+  P99 Latency: 212.375µs
+gRPC Performance:
+  Throughput: 10247.48 req/s
+  Avg Latency: 97.529µs
+  P99 Latency: 519.709µs
+
+Echo Comparison:
+  gRPC is 0.94x faster in throughput
+  gRPC has 0.94x lower average latency
+
+=== Ping ===
+REST Performance:
+  Throughput: 11803.82 req/s
+  Avg Latency: 84.644µs
+  P99 Latency: 530.334µs
+gRPC Performance:
+  Throughput: 10208.73 req/s
+  Avg Latency: 97.901µs
+  P99 Latency: 744.291µs
+
+Ping Comparison:
+  gRPC is 0.86x faster in throughput
+  gRPC has 0.86x lower average latency
+
+=== CreateItem ===
+REST Performance:
+  Throughput: 15958.51 req/s
+  Avg Latency: 62.61µs
+  P99 Latency: 133.917µs
+gRPC Performance:
+  Throughput: 17983.99 req/s
+  Avg Latency: 55.552µs
+  P99 Latency: 288.375µs
+
+CreateItem Comparison:
+  gRPC is 1.13x faster in throughput
+  gRPC has 1.13x lower average latency
+

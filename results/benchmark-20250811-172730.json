@@ -1,0 +1,33 @@
+{
+  "iterations": 1000,
+  "results": [
+    {
+      "Method": "REST",
+      "Operation": "Ping",
+      "Iterations": 1000,
+      "TotalTime": 41550042,
+      "MinLatency": 27750,
+      "MaxLatency": 573791,
+      "AvgLatency": 41502,
+      "P50Latency": 37375,
+      "P90Latency": 54542,
+      "P99Latency": 77708,
+      "Throughput": 24067.36436030558
+    },
+    {
+      "Method": "gRPC",
+      "Operation": "Ping",
+      "Iterations": 1000,
+      "TotalTime": 48717209,
+      "MinLatency": 34292,
+      "MaxLatency": 259208,
+      "AvgLatency": 48665,
+      "P50Latency": 47458,
+      "P90Latency": 56291,
+      "P99Latency": 84208,
+      "Throughput": 20526.627459302934
+    }
+  ],
+  "timestamp": "2025-08-11T17:27:30+09:00",
+  "warmup": 100
+}

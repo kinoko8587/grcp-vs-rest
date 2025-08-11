@@ -1,0 +1,102 @@
+syntax = "proto3";
+
+package bench.v1;
+
+option go_package = "github.com/chenpinjung/go-grpc-rest-bench/api/proto;bench";
+
+service BenchService {
+  // Ping - minimal payload for latency baseline
+  rpc Ping(PingRequest) returns (PingResponse) {}
+  
+  // Echo - test serialization overhead
+  rpc Echo(EchoRequest) returns (EchoResponse) {}
+  
+  // Item CRUD operations
+  rpc CreateItem(CreateItemRequest) returns (Item) {}
+  rpc GetItem(GetItemRequest) returns (Item) {}
+  rpc UpdateItem(UpdateItemRequest) returns (Item) {}
+  rpc DeleteItem(DeleteItemRequest) returns (Empty) {}
+  rpc ListItems(ListItemsRequest) returns (ListItemsResponse) {}
+  
+  // Bulk data processing
+  rpc ProcessBulk(BulkRequest) returns (BulkResponse) {}
+}
+
+message PingRequest {
+  int64 timestamp = 1;
+}
+
+message PingResponse {
+  int64 timestamp = 1;
+  string message = 2;
+}
+
+message EchoRequest {
+  string message = 1;
+  int32 number = 2;
+  repeated string items = 3;
+}
+
+message EchoResponse {
+  string message = 1;
+  int32 number = 2;
+  repeated string items = 3;
+}
+
+// Item represents a product/item in the system
+message Item {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+  double price = 4;
+  int64 created_at = 5;  // Unix timestamp
+  int64 updated_at = 6;  // Unix timestamp
+}
+
+message CreateItemRequest {
+  string name = 1;
+  string description = 2;
+  double price = 3;
+}
+
+message GetItemRequest {
+  string id = 1;
+}
+
+message UpdateItemRequest {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+  double price = 4;
+}
+
+message DeleteItemRequest {
+  string id = 1;
+}
+
+message Empty {}
+
+message ListItemsRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+}
+
+message ListItemsResponse {
+  repeated Item items = 1;
+  int32 total_count = 2;
+  int32 page = 3;
+  int32 page_size = 4;
+}
+
+message BulkRequest {
+  bytes data = 1;
+  int32 count = 2;
+  string operation = 3;  // e.g., "process", "transform", "validate"
+}
+
+message BulkResponse {
+  int32 processed = 1;
+  int64 size = 2;
+  string checksum = 3;
+  double processing_time_ms = 4;
+}
